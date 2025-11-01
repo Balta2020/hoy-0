@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTO 2
+https://98ca2.crackstreamslivehd.com/global/disney18/index.m3u8?token=d4f8910b22ff8f9782e64f7612307d4226dc45d1-9f-1762048760-1761994760&ip=201.220.137.225
+#EXTINF:-1, EVENTO 3
+https://d13.epicquesthero.com:999/hls/espn1hd.m3u8?md5=xjB68f1RElbQTDKZ-naKZA&expires=1762022796
+#EXTINF:-1, EVENTO 4
+https://d12.epicquesthero.com:999/hls/espn4hd.m3u8?md5=biJS-UgCtexIOY05tPXvVQ&expires=1762022903
+#EXTINF:-1, EVENTO 5
+https://d4.merichunidya.com:1686/hls/do29.m3u8?md5=6dkaU3whkX9tnKqxJzZ31g&expires=1762023225
